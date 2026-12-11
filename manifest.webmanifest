@@ -1,0 +1,19 @@
+{
+  "name": "RuchiMitra — South Indian Recipes & Smart Kitchen Tools",
+  "short_name": "RuchiMitra",
+  "description": "Explore South Indian recipes, kitchen tips and smart ingredient quantity calculators.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf8ef",
+  "theme_color": "#315b37",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
