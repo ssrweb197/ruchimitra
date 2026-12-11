@@ -344,3 +344,15 @@
 @media(prefers-reduced-motion:reduce){.hero-photo-frame>img{animation:none;transform:scale(1.12)}}
 
 .shop-hero{padding:55px 7vw;background:linear-gradient(120deg,#f5f5e9,#fbf8ef 62%,#f8eee1)}.shop-hero h1{font-size:clamp(34px,4.5vw,56px);line-height:1.08;color:#263d2b}.shop-hero p,.shop-note p{max-width:760px;color:var(--muted);line-height:1.8}.shop-disclosure{margin-top:20px;padding:14px;background:#fff;border-left:4px solid var(--green);font-size:12px;line-height:1.7}.shop-section{padding:48px 7vw}.shop-podi-section{background:#f7f8f2}.shop-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.shop-card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:white}.shop-emoji{height:100px;display:grid;place-items:center;background:#f2f4eb;font-size:42px}.shop-card-body{padding:16px}.shop-tag{font-size:9px;letter-spacing:1px;color:#82916e;font-weight:800}.shop-card h3{font-size:17px}.shop-card p{font-size:12px;line-height:1.6;color:var(--muted);min-height:48px}.shop-card .btn{width:100%;font-size:11px}.shop-note{padding:42px 7vw;text-align:center}@media(max-width:700px){.shop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shop-section{padding:36px 5vw}.shop-hero{padding:38px 5vw}.shop-card-body{padding:12px}.shop-card p{min-height:68px;font-size:10px}}
+/* RuchiMitra home-screen install card */
+.rm-install-card{display:flex;align-items:center;justify-content:space-between;gap:17px;margin:24px auto 26px;padding:18px 20px;max-width:1160px;border:1px solid #d9c9a0;border-radius:18px;background:linear-gradient(110deg,#fff7e7 0%,#f2f7e9 55%,#edf5e9 100%);box-shadow:0 10px 28px rgba(49,91,55,.09)}
+.rm-install-copy{display:flex;align-items:center;gap:13px;min-width:0}
+.rm-install-mark{display:grid;place-items:center;flex:0 0 46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#315b37,#8b9f54);color:#fff;font-size:24px}
+.rm-install-copy strong{display:block;color:#29472e;font-size:16px}
+.rm-install-copy small{display:block;color:#68785e;font-size:13px;margin-top:4px}
+.rm-install-actions{display:flex;gap:9px;flex-wrap:wrap}
+.rm-install-btn,.rm-install-help{border:0;border-radius:11px;padding:12px 17px;font-weight:800;font-size:14px;cursor:pointer}
+.rm-install-btn{background:linear-gradient(135deg,#315b37,#547d45);color:#fff;box-shadow:0 5px 14px rgba(49,91,55,.18)}
+.rm-install-help{background:#fff;color:#315b37;border:1px solid #cddcc6}
+.rm-install-card[hidden]{display:none!important}
+@media(max-width:650px){.rm-install-card{margin:17px 15px 22px;padding:15px;align-items:flex-start;flex-direction:column}.rm-install-copy strong{font-size:15px}.rm-install-actions{width:100%}.rm-install-actions button{flex:1}}
